@@ -25,20 +25,20 @@ Or run the wrapper script:
 ```
 
 Outputs:
-- `data/uam_logs.jsonl` — synthetic activity logs
-- `data/alerts.json` — alert artifacts (JSON)
-- `data/alerts.md` — human-readable alert summary
+- `data/uam_logs.jsonl` - synthetic activity logs
+- `data/alerts.json` - alert artifacts (JSON)
+- `data/alerts.md` - human-readable alert summary
 
 ## Lab scenarios
 
 The simulation injects multiple suspicious behaviors to replicate insider threat patterns:
 
-- **Off-hours access** — logins between 20:00–06:00 UTC.
-- **Large data transfers** — bulk copies of sensitive files.
-- **Repeated failed logins** — brute-force or credential stuffing attempts.
-- **USB exfiltration** — file access within a removable media window.
-- **Unauthorized access** — low-clearance users touching high-sensitivity assets.
-- **Access without approval** — activity without an approved access request on record.
+- **Off-hours access** - logins between 20:00–06:00 UTC.
+- **Large data transfers** - bulk copies of sensitive files.
+- **Repeated failed logins** - brute-force or credential stuffing attempts.
+- **USB exfiltration** - file access within a removable media window.
+- **Unauthorized access** - low-clearance users touching high-sensitivity assets.
+- **Access without approval** - activity without an approved access request on record.
 
 Adjust thresholds and parameters in `lab/config.json` to create new cases.
 
